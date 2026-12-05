@@ -76,6 +76,7 @@ sum.n <- function(x, n, impute = "mean", ...) {
     m <- median(x, na.rm = TRUE)
   } else if (impute == "none") {
     x <- na.omit(x)
+    return(sum(x))
   } else {
     stop("something went wrong :(")
   }
